@@ -1,9 +1,6 @@
 <?php
+require_once 'config.php';
 
-$conn = new mysqli("localhost", "root", "sehil123dz", "bibliothèque");
-if($conn->connect_error){
-    die("Erreur de connection");
-}
 
 
 $search = "";

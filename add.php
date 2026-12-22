@@ -1,6 +1,6 @@
 <?php
 
-$conn = new mysqli("localhost", "root", "sehil123dz", "bibliothèque");
+require_once 'config.php';
 
 
 if ($_SERVER["REQUEST_METHOD"] == "POST") {
