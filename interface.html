@@ -1,0 +1,72 @@
+li<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <title>Bibliothèque</title>
+        <link rel="stylesheet" href="intstyle.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    </head>
+    <body>
+        <header>
+            <h1>Bibliothèque</h1>
+        </header>
+        <div class="hero-container">
+        <section class="hero">
+            <div class="overlay">
+                <h2>Bienvenue dans votre bibliothèque</h2>
+                <p>Gérez vos livres, abonnés et préts facilement </p>
+            </div>
+        </section>
+        </div>
+        <div class="search-container">
+            <form action ="livres.php" method ="GET"
+            style ="display: flex; 
+            align-items: center;">
+            <input type="text"
+            placeholder="Recherche un livre...">
+            <button>
+                <svg xmlns="https://www.w3.org/2000/svg"
+                width="18" height="18" fill="none" stroke="currentColor"
+                stroke-width="2" viewBox="0 0 24 24">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+               </svg>
+            </button>
+            </form>
+        </div>
+
+        <section class="cards">
+            <div class="card">
+                <img src="book.jpg">
+                <h3>Gérez les livres</h3>
+                <p>Ajouter, modifier ou supprimer vos livres</p>
+                <button><a href="livres.php">Voir</a></button>
+            </div>
+            <div class="card">
+                <img src="user.jpg">
+                <h3>Gérez les abonnés</h3>
+                <p>Ajouter, modifier et supprimer vos abonnés</p>
+                <button><a href="abonne.php">Voir</a></button>
+            </div>
+            <div class="card">
+                <img src="loan.jpg">
+                <h3>Gérez les préts</h3>
+                <p>Suivres les préts et retours</p>
+                <button><a href="pret.php">Voir</a></button>
+            </div>
+        </section>
+        <section class="about">
+          <div class="about-text">
+                <h2>Bibliothèque Numèrique</h2>
+                <p>Une plateforme moderne pour tous vos livres et abonnés </p>
+                
+            </div>  
+            <div class="about-img">
+                <img src="library.jpg">
+            </div>
+        </section>
+        <footer>
+            <p> 2026 Bibliothèque - Tous droits réservés </p>
+        </footer>
+    </body>
+</html>
