@@ -1,40 +1,47 @@
-# Bibliothèque
-Digital Library
+Système de Gestion d'une Bibliothèque Numérique
 
-Project Description
+Présentation du projet
 
-A digital library website developed as an individual academic project.
+Application web de gestion d'une bibliothèque numérique, réalisée dans le cadre d'un projet universitaire individuel.
 
-The project allows users to browse and manage digital library content through a web interface connected to a MySQL database.
+L'application permet de gérer les ressources d'une bibliothèque et les opérations d'emprunt à travers une interface web dynamique connectée à une base de données relationnelle MySQL.
 
-Technologies Used
+Fonctionnalités principales
 
-- HTML
-- CSS
-- PHP
-- MySQL
-- XAMPP
+- Authentification et connexion des utilisateurs.
+- Gestion des livres : ajout, modification, suppression et consultation.
+- Gestion des abonnés.
+- Gestion des emprunts et des opérations de prêt.
+- Pages web dynamiques développées avec PHP.
+- Connexion à la base de données et gestion des informations.
 
-Main Features
+Technologies utilisées
 
-- Dynamic web pages developed with PHP.
-- Database design and management using MySQL.
-- Connection between the website and the database.
-- Local development and testing using XAMPP.
+- Frontend : HTML, CSS
+- Backend : PHP
+- Base de données : MySQL
+- Environnement de développement : XAMPP
+- Administration de la base de données : phpMyAdmin
 
-Database
+Base de données
 
-The project includes an SQL file containing the database structure and sample data.
+Le projet utilise une base de données relationnelle MySQL pour organiser et gérer les informations relatives aux livres, aux abonnés et aux emprunts.
 
-Installation
+Un fichier SQL contenant la structure de la base de données et des données d'exemple est fourni.
 
-1. Install XAMPP.
-2. Copy the project folder into the "htdocs" directory.
-3. Start Apache and MySQL.
-4. Import the SQL file into phpMyAdmin.
-5. Configure the database connection.
-6. Open the project through "http://localhost/".
+Installation et configuration
 
-Project Type
+1. Installer XAMPP.
+2. Copier le dossier du projet dans le répertoire "htdocs".
+3. Démarrer Apache.
+4. Vérifier que le serveur MySQL 8.0 est en cours d'exécution.
+5. Importer le fichier SQL dans la base de données à l'aide de phpMyAdmin.
+6. Configurer la connexion à la base de données dans le fichier local "config.php".
+7. Accéder à l'application via : "http://localhost/Bibliothèque/".
 
-Individual academic project.
+Remarque : Le fichier "config.php" est exclu du dépôt Git pour des raisons de sécurité. Il doit être configuré localement avant l'exécution de l'application.
+
+Informations sur le projet
+
+- Type de projet : Projet universitaire individuel.
+- Année de réalisation : 2026.
